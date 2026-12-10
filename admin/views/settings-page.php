@@ -135,7 +135,7 @@ function apc_render_plan_panel( $plan, $uid ) {
                 </div>
                 <div class="apc-field">
                     <label><?php esc_html_e( 'Button link (URL)', 'agint-pricing-cards' ); ?></label>
-                    <input type="url" class="apc-input" data-field="button_url" value="<?php echo esc_attr( $plan['button_url'] ); ?>" placeholder="https://" />
+                    <input type="text" inputmode="url" class="apc-input" data-field="button_url" value="<?php echo esc_attr( $plan['button_url'] ); ?>" placeholder="https://" />
                 </div>
             </div>
         </div>
