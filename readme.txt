@@ -4,7 +4,7 @@ Tags: pricing, pricing table, pricing cards, shortcode, plans
 Requires at least: 6.0
 Tested up to: 6.5
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -36,6 +36,10 @@ Optional attributes:
 * `layout` (`grid` or `carousel`) — overrides the saved Display setting for one placement. E.g. `[agint_pricing_cards layout="carousel"]`.
 
 == Changelog ==
+
+= 1.0.2 =
+* New: drag plans by their handle to reorder them.
+* Fix: the Popular plan now has an accent-colour border, as the admin hint describes.
 
 = 1.0.1 =
 * Fix: Save changes was blocked because the browser rejected the default `#` button link. Relative links and anchors are now accepted too.
