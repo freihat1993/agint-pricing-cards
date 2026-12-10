@@ -157,6 +157,23 @@
         $panels.on('click', '.apc-move-up',   function () { move($(this).closest('.apc-plan'), -1); });
         $panels.on('click', '.apc-move-down', function () { move($(this).closest('.apc-plan'),  1); });
 
+        /* Drag the handle in the list. Plans are saved in panel order, so the
+           panels follow the list after each drag. */
+        $list.sortable({
+            items: '> .apc-plan-item',
+            handle: '.apc-plan-item__handle',
+            axis: 'y',
+            tolerance: 'pointer',
+            placeholder: 'apc-plan-item__placeholder',
+            forcePlaceholderSize: true,
+            update: function () {
+                $list.children('.apc-plan-item').each(function () {
+                    $panels.append(panelFor($(this).data('uid')));
+                });
+                markDirty();
+            }
+        });
+
         /* ---------- live sync panel -> list item ---------- */
         function syncItem($panel) {
             var uid = $panel.data('uid');

@@ -61,7 +61,7 @@ class APC_Admin {
         wp_enqueue_script(
             'agint-pricing-cards-admin',
             APC_PLUGIN_URL . 'admin/js/admin.js',
-            array( 'jquery' ),
+            array( 'jquery', 'jquery-ui-sortable', 'jquery-touch-punch' ),
             APC_VERSION,
             true
         );

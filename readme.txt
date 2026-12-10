@@ -16,7 +16,7 @@ Responsive pricing cards with an admin manager: add/edit/reorder plans, per-card
 
 Manage plans under the **Pricing Cards** menu in wp-admin:
 
-* Add, edit, reorder (up/down) and remove plans — no code.
+* Add, edit, reorder (drag, or up/down) and remove plans — no code.
 * Per-plan **icon** picked from the Media Library, with a show/hide toggle.
 * A **description** line shown above the feature list.
 * Features managed one-per-line.

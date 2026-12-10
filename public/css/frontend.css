@@ -50,6 +50,11 @@
     height: 100%;
 }
 
+/* Popular plan: accent border. Stays above :hover so hover still wins. */
+.apc-card.is-popular {
+    border-color: var(--apc-accent);
+}
+
 /* Card hover: border grows from two opposite corners along the edges. */
 .apc-card::before {
     content: "";

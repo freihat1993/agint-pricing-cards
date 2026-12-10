@@ -79,7 +79,10 @@
 }
 .apc-plan-item:hover { background: #f6f7f8; }
 .apc-plan-item.is-active { background: var(--sel); border-left-color: var(--blue); }
-.apc-plan-item__handle { color: #b5b9bf; cursor: grab; flex: 0 0 auto; }
+.apc-plan-item__handle { color: #b5b9bf; cursor: grab; flex: 0 0 auto; touch-action: none; }
+.apc-plan-item.ui-sortable-helper { background: #fff; box-shadow: 0 6px 16px rgba(0, 0, 0, .12); }
+.apc-plan-item.ui-sortable-helper .apc-plan-item__handle { cursor: grabbing; }
+.apc-plan-item__placeholder { border: 1px dashed var(--blue); border-radius: 8px; }
 .apc-plan-item__body { flex: 1 1 auto; min-width: 0; }
 .apc-plan-item__name {
     display: block; font-weight: 600; font-size: 13.5px; color: var(--ink);
